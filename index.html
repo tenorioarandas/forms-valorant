@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Projeto Valorant</title>
+  </head>
+  <body>
+    <main>
+      <section class="form-container">
+        <h1>CADASTRO</h1>
+        <form action="">
+          <input
+            type="text"
+            placeholder="NOME DE USUÁRIO"
+            name="nome"
+            required
+          />
+          <input type="email" placeholder="EMAIL" name="email" required />
+          <input type="password" placeholder="SENHA" name="senha" required />
+
+          <div>
+            <input type="text" placeholder="24/02/2004" name="data" />
+            <input type="tel" placeholder="(81) 98566-4006" name="telefone" />
+          </div>
+
+          <label for="termos">
+            <input id="termos" type="checkbox" value="termos" />
+            Aceitos os<a href="#"> termos de uso</a> e
+            <a href="#">políticas de privacidade</a>*
+          </label>
+          <button type="submit">Cadastrar</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
